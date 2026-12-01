@@ -1,0 +1,27 @@
+# Large datasets and generated results
+results/
+*.parquet
+*.csv
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
