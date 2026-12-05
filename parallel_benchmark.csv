@@ -1,0 +1,2 @@
+settings,cores,serial_s,parallel_s,speedup,efficiency,same_results
+6,2,16.704619303000015,15.081694728000002,1.1076088996806814,0.5538044498403407,True

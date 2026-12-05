@@ -1,0 +1,16 @@
+{
+  "best_setting": {
+    "features": "raw+stats",
+    "trees": 500,
+    "samples": 18947,
+    "max_features": 0.5,
+    "recall": 0.8006072874493927,
+    "fpr": 0.15592119991045444,
+    "roc_auc": 0.8702380774351544,
+    "seconds": 6.243798044999949
+  },
+  "fpr_10A2_baseline": 0.4208641146183121,
+  "fpr_10A2b_tuned": 0.2658943362435639,
+  "fpr_10A2c_parallel_search": 0.15592119991045444,
+  "test_data_used": false
+}
