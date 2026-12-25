@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050A14">
+  <title>SpaceOryn | Satellite Security Research</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./overview.css">
+  <link rel="stylesheet" href="./dashboard.css">
+  <link rel="stylesheet" href="./theme.css">
+  <script src="./data/research-data.js" defer></script>
+  <script src="./data/matrices.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to dashboard</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html" aria-label="SpaceOryn home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <defs>
+              <radialGradient id="planet" cx=".35" cy=".3" r=".8"><stop stop-color="#42c9ec"/><stop offset=".42" stop-color="#16769e"/><stop offset="1" stop-color="#10324e"/></radialGradient>
+              <clipPath id="planet-clip"><circle cx="24" cy="24" r="15"/></clipPath>
+            </defs>
+            <circle cx="24" cy="24" r="15" fill="url(#planet)" stroke="#45c1e3" stroke-width="1.2"/>
+            <g clip-path="url(#planet-clip)" fill="none" stroke="#89d8ed" stroke-width=".8" opacity=".7">
+              <ellipse cx="24" cy="24" rx="7" ry="15"/><ellipse cx="24" cy="24" rx="13" ry="15"/>
+              <path d="M8 24h32M10 17q14 6 28 0M10 31q14-6 28 0M24 9v30"/>
+            </g>
+            <path d="M6 28C1 20 19 7 33 7c9 0 13 5 8 13M42 20c5 8-13 21-27 21-9 0-13-5-9-13" fill="none" stroke="#3bb8db" stroke-width="1.5" opacity=".8"/>
+            <circle cx="40" cy="12" r="2" fill="#85e5f6"/>
+          </svg>
+        </span>
+        <strong>SpaceOryn</strong>
+      </a>
+      <nav id="navigation" aria-label="Dashboard sections"></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer">SpaceOryn <span>·</span> Satellite security research <span>·</span> Offline validation</footer>
+</body>
+</html>
