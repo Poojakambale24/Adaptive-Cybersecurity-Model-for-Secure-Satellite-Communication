@@ -1,0 +1,6 @@
+,normal_candidate_or_no_alert,operational_pattern,manipulation_pattern,replay_pattern,uncertain_alert
+normal_candidate_or_no_alert,26866,548,0,1,1050
+operational_pattern,7806,142,0,11,422
+manipulation_pattern,0,0,731,3,1666
+replay_pattern,271,7,0,1965,157
+uncertain_alert,0,0,0,0,0
