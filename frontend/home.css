@@ -1,0 +1,208 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #e5f1ff;
+  background: #050a14;
+  --muted: #afc2da;
+  --cyan: #58b8ff;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.home {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  position: relative;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 76% 46%, #102039 0%, #0b1628 39%, #050a14 75%);
+}
+.stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("./assets/intro/stars.svg") repeat;
+  opacity: .5;
+}
+.skip {
+  position: absolute;
+  left: 12px;
+  top: 8px;
+  z-index: 10;
+  transform: translateY(-150%);
+  padding: 10px 14px;
+  color: #061321;
+  background: #9beaff;
+  border-radius: 6px;
+}
+.skip:focus { transform: translateY(0); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid #85e7ff; outline-offset: 5px; }
+.home-header {
+  width: min(100%, 1680px);
+  margin-inline: auto;
+  padding-inline: clamp(24px, 5.5vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+  z-index: 2;
+}
+.home-header { padding-block: 20px; }
+.home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+.home-brand svg { width: 43px; height: 43px; }
+.header-note { color: #8396ab; font-size: 13px; }
+.hero {
+  position: relative;
+  width: min(100%, 1680px);
+  min-height: min(720px, calc(100svh - 140px));
+  flex: 1;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  padding: 52px clamp(24px, 5.5vw, 96px) 82px;
+  isolation: isolate;
+}
+.hero:focus { outline: none; }
+.visual {
+  position: absolute;
+  z-index: -1;
+  overflow: hidden;
+  width: 71%;
+  height: 98%;
+  right: 0;
+  top: 0;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 66% 65% at 53% 50%, #000 42%, transparent 88%);
+  mask-image: radial-gradient(ellipse 66% 65% at 53% 50%, #000 42%, transparent 88%);
+}
+.visual video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: screen;
+}
+.hero-copy { width: min(47%, 610px); position: relative; z-index: 1; }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--cyan);
+  text-transform: uppercase;
+  letter-spacing: .19em;
+  font-size: 12px;
+  font-weight: 650;
+  margin: 0 0 22px;
+}
+.eyebrow span { width: 28px; height: 1px; background: var(--cyan); box-shadow: 0 0 12px #44c6f4; }
+h1 {
+  margin: 0;
+  max-width: 650px;
+  font-size: clamp(42px, 5.4vw, 88px);
+  font-weight: 650;
+  line-height: 1.04;
+  letter-spacing: -.062em;
+}
+h1 em { display: block; color: #58b8ff; font-style: normal; }
+.description {
+  margin: 24px 0 30px;
+  max-width: 510px;
+  color: var(--muted);
+  font-size: clamp(16px, 1.35vw, 21px);
+  line-height: 1.65;
+}
+.start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 54px;
+  padding: 0 23px;
+  border: 1px solid #58b8ff;
+  border-radius: 10px;
+  background: #58b8ff;
+  color: #071724;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 0 30px #36bce52b;
+  transition: background .2s, box-shadow .2s, transform .2s;
+}
+.start:hover { background: #ade1ff; box-shadow: 0 0 34px #36bce557; transform: translateY(-2px); }
+.start svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.topics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+.topics span {
+  color: #9fb6cb;
+  border: 1px solid #283d52;
+  background: #101e2d99;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.visual-controls {
+  position: absolute;
+  right: clamp(24px, 5.5vw, 96px);
+  bottom: 26px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #9bb1c5;
+  font-size: 12px;
+}
+.visual-label { display: inline-flex; align-items: center; gap: 7px; }
+.visual-label i { width: 6px; height: 6px; border-radius: 50%; background: #67d7f5; box-shadow: 0 0 9px #67d7f5; }
+#motion-toggle {
+  border: 1px solid #34516a;
+  border-radius: 18px;
+  color: #c1d6e8;
+  background: #112135;
+  padding: 7px 13px;
+  cursor: pointer;
+  font: inherit;
+}
+#motion-toggle[hidden] { display: none; }
+@media (max-width: 850px) {
+  .hero { flex-direction: column; align-items: stretch; justify-content: center; padding-top: 0; padding-bottom: 66px; min-height: auto; }
+  .visual { position: relative; order: 0; width: calc(100% + 32px); margin: -10px -16px 0; height: clamp(230px, 53vw, 420px); }
+  .hero-copy { order: 1; width: 100%; max-width: 600px; }
+  h1 { font-size: clamp(42px, 8vw, 66px); }
+  h1 em { display: inline; }
+  .description { margin: 17px 0 22px; }
+  .eyebrow { margin-bottom: 14px; }
+  .topics { margin-top: 20px; }
+  .visual-controls { bottom: 16px; }
+}
+@media (max-width: 480px) {
+  .home-header { padding-block: 14px; }
+  .home-brand { font-size: 20px; }
+  .home-brand svg { width: 36px; height: 36px; }
+  .header-note, .visual-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .start { transition: none; }
+  .start:hover { transform: none; }
+}
+/* Suppress the reference video's peripheral interface while retaining the orbital motion. */
+.visual {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 34%, #000 47%, #000 74%, transparent 94%), linear-gradient(to bottom, transparent 0%, transparent 10%, #000 22%, #000 85%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, transparent 34%, #000 47%, #000 74%, transparent 94%), linear-gradient(to bottom, transparent 0%, transparent 10%, #000 22%, #000 85%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+@media (max-width: 850px) {
+  .hero-copy { order: 2; }
+  .visual-controls { position: static; order: 1; align-self: flex-end; margin: 0 0 20px; }
+  .hero { padding-bottom: 30px; }
+}

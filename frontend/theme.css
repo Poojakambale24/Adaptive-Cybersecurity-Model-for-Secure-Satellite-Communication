@@ -1,0 +1,73 @@
+/* SpaceOryn v9 · deep navy interface palette */
+:root {
+  --bg: #050a14;
+  --chart-bg: #0b1628;
+  --surface: #102039;
+  --surface-2: #152a45;
+  --surface-3: #19334f;
+  --line: #254365;
+  --line-soft: #203653;
+  --grid: #203653;
+  --text: #e5f1ff;
+  --muted: #afc2da;
+  --subtle: #8ba4c1;
+  --cyan: #58b8ff;
+  --cyan-bright: #49d6e9;
+}
+body, body:has(.overview-board) {
+  background: radial-gradient(ellipse at 55% -25%, #102039 0%, transparent 48%), var(--bg);
+  color: var(--text);
+}
+.panel, .overview-board .panel {
+  background: linear-gradient(145deg, #102039, #0b1729 82%);
+  border-color: var(--line);
+  box-shadow: inset 0 1px 0 #36577733, 0 5px 18px #00000025;
+}
+.metric, .overview-board .overview-baseline .metric, .dataset-tile,
+.mini-node, .arch-step, .flow-node, .flow-branches > div,
+.model-branches > div, .arch-input {
+  background: var(--surface-2);
+  border-color: var(--line);
+}
+.inset, .dataset-breakdown, .latency-inset, .gallery details,
+.scenario, .metric-filter button, .stage-rail, .pill {
+  background: #0d1b30;
+  border-color: var(--line);
+}
+.trace-chart, .figure-frame, .evidence-figure a, .matrix-scroll {
+  background: var(--chart-bg);
+  border-color: var(--line);
+}
+.trace-chart text, .diagram-text { fill: var(--text); }
+.diagram-text .diagram-label { fill: var(--muted); }
+.diagram-box { fill: var(--surface-2); stroke: #315477; }
+.diagram-box .decision-diamond { fill: #173653; stroke: #41779b; }
+.diagram-box .diagram-alert { fill: #392637; stroke: #a45f75; }
+.diagram-lines { stroke: #789fc0; }
+.comparison-track, .bar-groups {
+  background-color: var(--chart-bg);
+  border-color: var(--line);
+}
+.comparison-track { background-image: repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px 25%); }
+.bar-groups { background-image: repeating-linear-gradient(to top, var(--grid) 0 1px, transparent 1px 25%); }
+.window-track { background-image: repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px 5%); }
+.compute-track, .distribution { background-color: #17304c; }
+thead th { background: var(--surface-2); color: var(--muted); }
+th, td { border-color: var(--line-soft); }
+#navigation a:hover, #navigation a.active, .scenario.selected, .scenario:hover,
+.metric-filter button.selected, .metric-filter button:hover,
+.stage-rail button.selected, .stage-rail button:hover {
+  background: #173653;
+  border-color: #39759e;
+  color: var(--text);
+}
+.text-link, .dataset-examples a { color: var(--cyan); }
+.insight, .latency-highlight, .small-action, .play-controls button, select {
+  background: #12304b;
+  border-color: #2e5376;
+}
+.insight, .latency-highlight, .latency-highlight strong { color: #b9eaff; }
+.overview-mission::before {
+  background: linear-gradient(180deg, transparent 25%, #050a1422 43%, #0b1628df 74%, #0b1628f5 100%);
+}
+.mission-tags span { background: #102039dd; border-color: var(--line); }

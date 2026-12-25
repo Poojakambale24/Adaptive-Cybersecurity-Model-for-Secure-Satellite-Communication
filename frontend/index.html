@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050A14">
+  <title>SpaceOryn | Satellite Security Research</title>
+  <link rel="stylesheet" href="./home.css">
+  <script src="./home.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#intro">Skip to introduction</a>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="home-header">
+    <a class="home-brand" href="./index.html" aria-label="SpaceOryn home">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <defs><radialGradient id="orb" cx=".3" cy=".25" r=".85"><stop stop-color="#68ddf5"/><stop offset=".5" stop-color="#1679a6"/><stop offset="1" stop-color="#123150"/></radialGradient></defs>
+        <circle cx="24" cy="24" r="15" fill="url(#orb)" stroke="#55c8e5"/>
+        <g fill="none" stroke="#a5e8f5" stroke-width=".8" opacity=".7"><ellipse cx="24" cy="24" rx="7" ry="15"/><ellipse cx="24" cy="24" rx="13" ry="15"/><path d="M9 24h30M11 17q13 6 26 0M11 31q13-6 26 0"/></g>
+        <path d="M6 28C1 20 19 7 33 7c9 0 13 5 8 13M42 20c5 8-13 21-27 21-9 0-13-5-9-13" fill="none" stroke="#4ec6e3" stroke-width="1.6"/>
+        <circle cx="40" cy="12" r="2" fill="#a5edfa"/>
+      </svg>
+      <span>SpaceOryn</span>
+    </a>
+    <span class="header-note">Satellite Security Research</span>
+  </header>
+  <main id="intro" class="hero" tabindex="-1">
+    <div class="visual" aria-hidden="true">
+      <video id="orbital-video" muted loop playsinline preload="auto" poster="./assets/intro/satellite-poster.webp">
+        <source src="./assets/intro/satellite-motion.mp4" type="video/mp4">
+      </video>
+    </div>
+    <section class="hero-copy" aria-labelledby="intro-title">
+      <p class="eyebrow"><span></span> Adaptive cybersecurity</p>
+      <h1 id="intro-title">Protecting satellite <em>telemetry.</em></h1>
+      <p class="description">SpaceOryn explores how adaptive anomaly detection can identify telemetry manipulation and replay attacks in satellite communications.</p>
+      <a class="start" href="./dashboard.html#overview">
+        Start Dashboard
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      </a>
+      <div class="topics" aria-label="Project topics">
+        <span>ESA-AD v2</span><span>Telemetry analysis</span><span>Adaptive detection</span>
+      </div>
+    </section>
+    <div class="visual-controls">
+      <span class="visual-label"><i></i> Orbital visualization</span>
+      <button id="motion-toggle" type="button" aria-label="Pause animation" hidden>Pause</button>
+    </div>
+  </main>
+</body>
+</html>
